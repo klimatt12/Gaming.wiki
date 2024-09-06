@@ -20,4 +20,13 @@ Enter your title and Company, and then click "Create Account"
 ![ddfree4](https://github.com/user-attachments/assets/57e209a6-f731-4b1b-8937-7b20687319af)
 
 
-Congrats!  You are logged in to Datadog!
+Congrats, you are now logged in to Datadog! Only one step left to go! We are going to need an API key.  Let's grab it.
+
+In the bottom left corner, you will see your name.  Hovering over it will show a number of menu options - we want the one that says "API Keys" under Organizational settings:
+![ddapi1](https://github.com/user-attachments/assets/aaa8822e-9dd2-4fc6-95f6-508c8d59f246)
+
+Unless you've used datadog before, there should only be one key here. We are going to need to provide this during the installation process.  You can copy it by hovering over the righthand side of the row.
+
+![ddapi2](https://github.com/user-attachments/assets/df7cc42b-6852-475e-8ac2-e4690ffce888)
+
+Also, note the URL  of the page you are on: for the author, it starts with https://us5.datadoghq.com/, but there are a handful of values it could be. We may need to provide this value later as well.
