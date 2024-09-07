@@ -29,4 +29,3 @@ Unless you've used datadog before, there should only be one key here. We are goi
 
 ![ddapi2](https://github.com/user-attachments/assets/df7cc42b-6852-475e-8ac2-e4690ffce888)
 
-Also, note the URL  of the page you are on: for the author, it starts with https://us5.datadoghq.com/, but there are a handful of values it could be. We may need to provide this value later as well.
